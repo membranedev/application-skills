@@ -16,7 +16,7 @@ metadata:
 
 ZeroBounce is an email validation service that helps businesses remove invalid or risky email addresses from their marketing lists. It's used by marketers, sales teams, and developers to improve email deliverability and reduce bounce rates.
 
-Official docs: https://developers.zerobounce.net/
+Official docs: https://www.zerobounce.net/docs/
 
 ## ZeroBounce Overview
 
